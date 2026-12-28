@@ -379,8 +379,8 @@ function QuestsView({ compact }) {
           <Text style={styles.questType}>INTERACTIVE MAP / FAN PROJECT</Text>
           <Text style={styles.questName}>The Marauder&apos;s Map</Text>
           <Text style={styles.questDescription}>
-            An unofficial, interactive map of Hogwarts and its grounds. Explore the castle by floor,
-            trace routes, and follow the story through the books.
+            A world map for Harry Potter fans to register themselves and see where they appear among
+            the wider fan community.
           </Text>
 
           <View style={styles.questActions}>
