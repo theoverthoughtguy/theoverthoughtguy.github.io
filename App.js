@@ -384,7 +384,7 @@ function QuestsView({ compact }) {
           </Text>
 
           <View style={styles.questActions}>
-            <Button onPress={() => Linking.openURL('https://mischiefmaps.com/')}>
+            <Button onPress={() => Linking.openURL('https://unofficial-hp-worldfanmap.theoverthoughtguy.workers.dev/')}>
               OPEN THE MAP
             </Button>
           </View>
