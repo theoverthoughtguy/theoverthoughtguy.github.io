@@ -20,4 +20,5 @@ The `main` branch deploys automatically through `.github/workflows/deploy-pages.
 The workflow exports the Expo web app to `dist` and publishes that folder as the parent site.
 
 The Marauder's Map remains an independent Cloudflare deployment. The parent site's Quests tab
-links to `https://mischiefmaps.com/` rather than embedding or copying the Worker.
+links to `https://unofficial-hp-worldfanmap.theoverthoughtguy.workers.dev/` rather than embedding
+or copying the Worker.

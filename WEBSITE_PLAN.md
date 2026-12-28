@@ -647,7 +647,7 @@ Before implementation, collect:
 ### Version 0.8 — 2026-12-28
 
 - Added The Marauder's Map as the first live territory in Quests
-- Connected the territory card to the deployed map at `mischiefmaps.com`
+- Connected the territory card to the deployed map at `unofficial-hp-worldfanmap.theoverthoughtguy.workers.dev`
 - Kept The Thought Loop as the parent site's primary Home experience
 
 ### Version 0.5 — 2026-11-30
